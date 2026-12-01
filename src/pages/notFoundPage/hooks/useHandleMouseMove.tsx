@@ -1,4 +1,4 @@
-import { useMotionValue, useSpring, useTransform } from 'framer-motion';
+import { useMotionValue, useSpring, useTransform } from 'motion/react';
 
 export const useHandleMouseMove = () => {
   const mouseX = useMotionValue(0);

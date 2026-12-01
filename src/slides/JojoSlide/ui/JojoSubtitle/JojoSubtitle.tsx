@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { TEXTS } from './texts.config';
 import { SubtitleBorders } from './SubtitleBorders';
 import { SubtitleStar } from './SubtitleStar';

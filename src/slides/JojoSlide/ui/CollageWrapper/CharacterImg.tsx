@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import JojoImg from './assets/Jojo.avif';
 
 export const CharacterImg = () => {

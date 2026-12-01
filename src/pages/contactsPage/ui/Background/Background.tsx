@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import BackgroundImage from '../../assets/background.avif';
 
 export const Background = () => {

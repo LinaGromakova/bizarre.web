@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import PortraitImage from './assets/Hirohiko.avif';
 
 export const PortraitWrapper = () => {

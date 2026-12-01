@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { yOffsets } from './yOffsets.config';
 
 export const JojoTitle = () => {
