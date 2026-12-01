@@ -1,7 +1,7 @@
 import { ArrowIcon } from '@/shared';
 import { ARROWS } from '../../configs/arrows.config';
 import clsx from 'clsx';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 export const ArrowList = () => {
   return (

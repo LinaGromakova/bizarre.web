@@ -2,7 +2,7 @@ import clsx from 'clsx';
 import NextIcon from './assets/Next.svg?react';
 import PrevIcon from './assets/Prev.svg?react';
 import type { Swiper as SwiperClass } from 'swiper';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { handleClick } from './model/handleClick';
 
 interface BtnSliderControllerProps {

@@ -1,5 +1,5 @@
-import { motion } from 'framer-motion';
-import type { MotionValue } from 'framer-motion';
+import { motion } from 'motion/react';
+import type { MotionValue } from 'motion/react';
 
 interface NotFoundHeaderProps {
   standX: MotionValue<number>;

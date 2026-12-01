@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import type { FormFieldInterface } from '../../types/interfaceFormField';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 interface FormFieldProps {
   field: FormFieldInterface;

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { SLIDES } from '../../config/slides';
 import { VARIANTS_ANIMATE } from '../../config/variantsAnimate';
 import { useMotion } from '../../hooks/useMotion';

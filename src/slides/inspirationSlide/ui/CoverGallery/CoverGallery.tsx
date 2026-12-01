@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { COVERS } from './config/covers.config';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 export const CoverGallery = () => {
   return (

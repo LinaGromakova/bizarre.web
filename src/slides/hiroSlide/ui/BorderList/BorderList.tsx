@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { BORDERS, CORNERS, ORIGINS } from '../../configs/borders.config';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 export const BorderList = () => {
   return (

@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { SubtitleStars } from './SubtitleStars';
 
 export const InspirationSubtitle = () => {

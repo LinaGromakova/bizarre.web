@@ -1,7 +1,7 @@
 import { StarIcon } from '@/shared';
 import { STARS } from '../../configs/stars.config';
 import clsx from 'clsx';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 
 export const StarList = () => {
   return (
